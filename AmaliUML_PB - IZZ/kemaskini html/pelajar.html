@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Masuk - Pelajar</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <button class="menu-btn" onclick="toggleSidebar()" aria-label="Buka menu">&#9776;</button>
+
+    <div class="sidebar-overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+    <div class="sidebar" id="sidebar">
+        <button class="sidebar-close" onclick="toggleSidebar()" aria-label="Tutup menu">&times;</button>
+        <h3>Jenis Pengguna</h3>
+        <nav>
+            <a href="pelajar.html" class="active">&#127891; Pelajar</a>
+            <a href="guru.html">&#128104;&#8205;&#127979; Guru Penyelaras Kelab</a>
+            <a href="admin.html">&#128737; Admin</a>
+        </nav>
+    </div>
+
+    <div class="login-container">
+        <h2>Sistem Pendaftaran Aktiviti Kelab Kolej</h2>
+        <h1>Log Masuk Pelajar</h1>
+
+        <form>
+
+            <div class="input-group">
+                <label for="username">ID Pelajar</label>
+                <input type="text" id="username" name="username" placeholder="cth. 2024-00123" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Kata Laluan</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="remember-me">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Ingat saya</label>
+            </div>
+
+            <button type="submit" class="login-button">Log Masuk</button>
+
+        </form>
+
+        <p class="forgot-password"><a href="#">Lupa kata laluan?</a></p>
+
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('open');
+            document.getElementById('overlay').classList.toggle('active');
+        }
+    </script>
+
+</body>
+
+</html>
